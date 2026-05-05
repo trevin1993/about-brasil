@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Minha Página</title>
+  <style>
+    
+    body {
+      box-sizing: border-box;
+      background-color: blanchedalmond;
+    }
+    
+  .navbar {
+       background-color: olive;
+       height: 20px;
+       display: flex;
+       justify-content: space-between;
+       padding: 20px;
+}
+  nav {
+    display: flex;
+    gap: 10px;
+  }
+  .logo {
+     color: yellow;
+     font-weight: 550;
+     font-size: 24px;
+}
+  a {
+   color: white;
+   text-decoration: none;
+   font-size: 15px
+}
+
+  .hero {
+     background: linear-gradient(to right bottom, green, blue);
+     padding: 80px 24px;
+     text-align: center;
+}  
+  h1 {
+    color: white;
+    font-size: 46px;
+    text-align: center;
+  }
+  p {
+    text-align: center;    
+  }
+  .subtitle {
+    color: yellow;
+    font-size: 18px;
+  }
+  .cplus {
+    color: white;
+    font-weight: 100;
+  }
+  .hero-btn {
+    padding: 10px 15px;
+    color: darkblue;
+    font-weight: bold;
+    background-color: rgb(218, 218, 20);
+    border-radius: 25px;
+
+  }
+
+  .section-title{
+    text-align: center;
+    color: darkblue;
+    font-size: 30px;
+  }
+
+  .section-subtitle {
+    color: rgb(129, 128, 128);
+    font-size: 14px;
+  }
+  .cards{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    padding-top: 20px;
+    margin-bottom: 50px;
+  }
+  .card {
+    background-color: white;
+    border: 1px solid rgb(194, 192, 192, 0.3);
+    height: 250px;
+    width: 200px;
+    border-radius: 15px;
+  }
+  .card-img {
+    text-align: center;
+    background-color: rgb(250, 238, 239);
+    padding: 30px;
+    font-size: 36px;
+    border-radius: 15px 15px 0px 0px;
+  }
+  .card-body {
+    color: rgb(122, 121, 121);
+    text-align: center;
+    font-size: small;
+    font-weight: 100;
+    padding: 10px;
+  }
+  h3 {
+    color: rgb(2, 2, 121);
+  }
+  .card-tag {
+    font-weight: bold;
+    color: rgb(25, 109, 25);
+    background-color: rgb(226, 220, 220);
+    padding: 0px 5px;
+    border-radius: 10px;
+  }
+  .highlight-bar {
+    text-align: center;
+    background-color: rgb(53, 19, 134);
+    padding: 50px;
+  }
+  .big-forest {
+    color: rgb(240, 201, 27);
+    font-size: 30px;
+  }
+  .amazon {
+    color: white;
+  }
+  .stats {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin: 40px;
+
+  }
+  .stat-number {
+    font-weight: bold;
+    font-size: 36px;
+    color: seagreen;
+  }
+  .stat-label {
+    color: rgb(109, 109, 109);
+  }
+  footer {
+    color: lightgray;
+    background-color: black;
+    text-align: center;
+    padding: 25px;
+    font-size: 14px;
+  }
+  </style>
+</head>
+
+<body>
+  <header class="navbar">
+    <div class="logo">🇧🇷 Brasil</div>
+    <nav>
+      <a href="#">Início</a>
+      <a href="#">Regiões</a>
+      <a href="#">Cultura</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h1>Brasil</h1>
+    <p class="subtitle">Ordem e Progresso</p>
+    <p class="cplus">Um país de dimensões continentais, biodiversidade única e uma gente calorosa<br>que encanta o mundo.</p>
+    <button class="hero-btn">EXPLORAR</button>
+  </section>
+
+  <section class="section">
+    <h2 class="section-title">As Regiões do Brasil</h2>
+    <p class="section-subtitle">Cinco regiões, cinco mundos diferentes</p>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-img">🌿</div>
+        <div class="card-body">
+        <h3>Norte</h3>
+        <p>Lar da Floresta Amazônica, com rios imensos e biodiversidade incomparável.</p>
+        <span class="card-tag">Amazônia</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">☀️</div>
+        <div class="card-body">
+        <h3>Nordeste</h3>
+        <p>Beleza do litoral, forró, Carnaval vibrante e a hospitalidade mais calorosa do país.</p>
+        <span class="card-tag">Cultura</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">🏙️</div>
+        <div class="card-body">
+        <h3>Sudeste</h3>
+        <p>Centro econômico do país, berço do samba e Cristo Redentor.</p>
+        <span class="card-tag">Metrópole</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">🌾</div>
+        <div class="card-body">
+        <h3>Sul</h3>
+        <p>Influência europeia, Foz do Iguaçu e tradição gaúcha com chimarrão.</p>
+        <span class="card-tag">Tradição</span></div>
+      </div>
+
+      <div class="card">
+        <div class="card-img">🌅</div>
+        <div class="card-body">
+        <h3>Centro-Oeste</h3>
+        <p>Brasília futurista, o Pantanal e o cerrado cheio de vida.</p>
+        <span class="card-tag">Natureza</span>
+       </div>
+      </div>
+    </div>
+
+  </section>
+  <div class="highlight-bar">
+    <h2 class="big-forest">A Maior Floresta Tropical do Mundo</h2>
+    <p class="amazon">A Amazônia cobre mais de 5,5 milhões de km² e abriga cerca de 10% de todas as espécies<br> vivas do planeta.</p>
+  </div>
+
+  <div class="stats">
+    <div class="stat"><div class="stat-number">215M</div><div class="stat-label">Habitantes</div></div>
+    <div class="stat"><div class="stat-number">8,5M</div><div class="stat-label">km²</div></div>
+    <div class="stat"><div class="stat-number">5</div><div class="stat-label">Regiões</div></div>
+    <div class="stat"><div class="stat-number">26</div><div class="stat-label">Estados</div></div>
+    <div class="stat"><div class="stat-number">5x</div><div class="stat-label">Copa do Mundo</div></div>
+  </div>
+
+  <footer>Feito com <span>♥</span> — Brasil, um país continental</footer>
+
+</body>
+</html>
